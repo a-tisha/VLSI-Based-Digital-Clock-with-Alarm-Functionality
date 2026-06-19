@@ -1,0 +1,12 @@
+# Logic Simulation & Tool Configurations
+*.vcd
+*.log
+*.jou
+*.pb
+*.str
+*.xpr
+build/
+xsim.dir/
+.Xil/
+clock_sim
+.DS_Store
